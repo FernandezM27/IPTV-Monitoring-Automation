@@ -74,7 +74,7 @@ This is a **personal learning project**, not a production monitoring platform. I
 ## Evidence to add before sharing
 
 1. A screenshot of the saved cron schedule ![Cron Schedule](screenshots/cron-schedule.jpg).
-2. A screenshot or redacted excerpt of ![IPTV Logs](screenshots/IPTV-log.jpg) showing recent `ONLINE` and `OFFLINE` checks.
+2. A screenshot or redacted excerpt of ![IPTV Logs](screenshots/IPTV-logs.jpg) showing recent `ONLINE` and `OFFLINE` checks.
 3. A screenshot of your `monitor.sh` (or the script file itself, after removing passwords, tokens and private network details).
 4. Optional: a screenshot of the playlist displaying on the TV (avoid copyrighted channel content).
 
