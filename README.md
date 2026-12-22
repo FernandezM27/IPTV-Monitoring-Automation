@@ -1,5 +1,3 @@
-# IPTV-Monitoring-Automation
-A Linux-based IPTV monitoring project using Bash, Python, and cron to automate stream availability checks.
 # IPTV Stream Monitoring & Playlist Automation
 
 **Personal project | Linux, Bash, Python, cron, curl, M3U playlists**
